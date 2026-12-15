@@ -1,0 +1,202 @@
+{
+  "🇧🇩 বাংলাদেশ — আজকের খবর": {
+    "when": "night",
+    "max_stories": 5,
+    "lookback_hours": 24,
+    "sources": [
+      {
+        "name": "Google News BD — প্রধান খবর",
+        "url": "https://news.google.com/rss/search?q=%28site%3Aprothomalo.com+OR+site%3Athedailystar.net+OR+site%3Abdnews24.com+OR+site%3Adhakatribune.com+OR+site%3Atbsnews.net%29+Bangladesh+when%3A1d&hl=en-BD&gl=BD&ceid=BD%3Aen"
+      },
+      {
+        "name": "Google News BD — বাংলা খবর",
+        "url": "https://news.google.com/rss/search?q=%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6+%E0%A6%86%E0%A6%9C%E0%A6%95%E0%A7%87%E0%A6%B0+%E0%A6%96%E0%A6%AC%E0%A6%B0+when%3A1d&hl=bn&gl=BD&ceid=BD%3Abn"
+      }
+    ]
+  },
+  "🛡️ বাংলাদেশ Cybersecurity — কাজ, চাকরি, ইভেন্ট ও বাউন্টি": {
+    "when": "both",
+    "max_stories": 6,
+    "lookback_hours": 168,
+    "sources": [
+      {
+        "name": "BD Cyber — কাজ ও আপডেট",
+        "url": "https://news.google.com/rss/search?q=Bangladesh+%28%22cybersecurity%22+OR+%22cyber+security%22+OR+%22%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0+%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%22+OR+CIRT+OR+NCSA%29+when%3A7d&hl=en-BD&gl=BD&ceid=BD%3Aen"
+      },
+      {
+        "name": "BD Cyber — চাকরি (LinkedIn/Bdjobs/ওয়েব)",
+        "url": "https://news.google.com/rss/search?q=Bangladesh+%28%22cyber+security%22+OR+cybersecurity+OR+SOC+OR+%22information+security%22%29+%28job+OR+hiring+OR+vacancy+OR+%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%29+%28site%3Alinkedin.com+OR+site%3Abdjobs.com+OR+site%3Anextjobz.com.bd+OR+site%3Athedailystar.net%29+when%3A7d&hl=en-BD&gl=BD&ceid=BD%3Aen",
+        "must_match": [
+          [
+            "cyber",
+            "সাইবার",
+            "cirt",
+            "ncsa",
+            "information security",
+            "bug bounty",
+            "ctf",
+            "hacking",
+            "হ্যাক",
+            "security governance",
+            "grc",
+            "soc analyst",
+            "penetration test",
+            "vulnerability"
+          ]
+        ]
+      },
+      {
+        "name": "BD Cyber — ইভেন্ট, CTF ও বাউন্টি",
+        "url": "https://news.google.com/rss/search?q=Bangladesh+%28cybersecurity+OR+%22cyber+security%22%29+%28event+OR+workshop+OR+conference+OR+CTF+OR+%22bug+bounty%22+OR+bounty+OR+drill+OR+competition%29+when%3A14d&hl=en-BD&gl=BD&ceid=BD%3Aen",
+        "must_match": [
+          [
+            "cyber",
+            "সাইবার",
+            "cirt",
+            "ncsa",
+            "information security",
+            "bug bounty",
+            "ctf",
+            "hacking",
+            "হ্যাক"
+          ],
+          [
+            "event",
+            "workshop",
+            "conference",
+            "ctf",
+            "bounty",
+            "drill",
+            "competition",
+            "seminar",
+            "roundtable",
+            "summit",
+            "fest",
+            "ইভেন্ট",
+            "প্রতিযোগিতা"
+          ]
+        ]
+      },
+      {
+        "name": "BD Cyber — অফিসিয়াল ইভেন্ট (CIRT/EventifyBD)",
+        "url": "https://news.google.com/rss/search?q=%28site%3Acirt.gov.bd+OR+site%3Aeventifybd.com%29+%28cyber+OR+drill+OR+CTF+OR+security%29+when%3A30d&hl=en-BD&gl=BD&ceid=BD%3Aen",
+        "must_match": [
+          [
+            "cyber",
+            "সাইবার",
+            "cirt",
+            "ncsa",
+            "information security",
+            "bug bounty",
+            "ctf",
+            "hacking",
+            "হ্যাক",
+            "drill"
+          ]
+        ]
+      }
+    ],
+    "must_match": [
+      [
+        "bangladesh",
+        "bangladeshi",
+        "বাংলাদেশ",
+        "dhaka",
+        "ঢাকা",
+        "cirt",
+        "ncsa",
+        "bgd e-gov",
+        "bangladesh computer council"
+      ],
+      [
+        "cyber",
+        "সাইবার",
+        "cirt",
+        "ncsa",
+        "soc analyst",
+        "information security",
+        "bug bounty",
+        "ctf",
+        "hacking",
+        "হ্যাক"
+      ]
+    ]
+  },
+  "🤖 বাংলাদেশ AI — অগ্রগতি ও জনপ্রিয় প্রজেক্ট": {
+    "when": "both",
+    "max_stories": 4,
+    "lookback_hours": 168,
+    "sources": [
+      {
+        "name": "BD AI — প্রজেক্ট ও অগ্রগতি",
+        "url": "https://news.google.com/rss/search?q=Bangladesh+%28%22artificial+intelligence%22+OR+AI%29+%28project+OR+startup+OR+launch+OR+award+OR+research+OR+university%29+when%3A7d&hl=en-BD&gl=BD&ceid=BD%3Aen"
+      },
+      {
+        "name": "BD AI — বাংলা আলোচনা",
+        "url": "https://news.google.com/rss/search?q=%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6+%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AE+%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE+AI+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F+when%3A7d&hl=bn&gl=BD&ceid=BD%3Abn"
+      }
+    ],
+    "must_match": [
+      [
+        "ai",
+        "artificial intelligence",
+        "কৃত্রিম বুদ্ধিমত্তা",
+        "এআই",
+        "machine learning"
+      ]
+    ]
+  },
+  "🌍 World": {
+    "when": "both",
+    "max_stories": 3,
+    "lookback_hours": 30,
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/rss"
+      }
+    ]
+  },
+  "🌐 Global AI & Technology": {
+    "when": "both",
+    "max_stories": 3,
+    "lookback_hours": 30,
+    "sources": [
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/technology/ai/rss/"
+      },
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml"
+      }
+    ]
+  },
+  "🔐 Global Cybersecurity": {
+    "when": "both",
+    "max_stories": 4,
+    "lookback_hours": 30,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://feeds.feedburner.com/TheHackersNews"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/feed/"
+      },
+      {
+        "name": "CISA Advisories",
+        "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+      }
+    ]
+  }
+}
